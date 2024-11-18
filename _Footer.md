@@ -9,8 +9,7 @@ This project is licensed under the [MIT License](LICENSE). See the [LICENSE](LIC
 
 ## Contributing
 
-We welcome contributions from the community! To contribute to **PixelStream TV OS**, please refer to the [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to get started.
+We welcome contributions from the community! To contribute to **PixelStream tvOS**, please refer to the [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to get started.
 
----
 
 Made with ❤️ by [Ahmad Alhawari](https://github.com/yourusername).
