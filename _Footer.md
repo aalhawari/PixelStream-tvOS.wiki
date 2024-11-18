@@ -1,5 +1,3 @@
----
-
 ## Credits
 
 - **PixelStream tvOS** is an open-source project created and maintained by Ahmad Alhawari (https://github.com/aalhawari).
