@@ -13,7 +13,7 @@ PixelStream tvOS is a custom-built, open-source tvOS platform designed to provid
 ## Installation:
 1. Clone the repository:
 * Use Git to clone the repository to your local machine:
-`git clone https://github.com/yourusername/pixelstream-tv-os.git`
+`git clone https://github.com/aalhawari/PixelStream-tvOS.wiki.git`
 
 2. Follow the Installation Guide:
 * Navigate to the repository folder and follow the step-by-step installation instructions for your platform.
