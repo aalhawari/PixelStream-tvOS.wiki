@@ -1,3 +1,5 @@
+
+![image](https://github.com/user-attachments/assets/23628bdb-cb9d-4e25-a7ae-b98b829cf891)
 # PixelStream tvOS
 
 PixelStream tvOS is a custom-built, open-source tvOS platform designed to provide a seamless and immersive streaming experience. Tailored for modern smart TVs, PixelStream offers smooth, high-definition media playback with a focus on performance and user-friendly design. Whether you're a content creator, developer, or a media enthusiast, PixelStream brings your favorite movies, shows, and apps to life with a stunning, intuitive interface.
