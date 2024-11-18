@@ -13,4 +13,4 @@ We welcome contributions from the community! To contribute to **PixelStream TV O
 
 ---
 
-Made with ❤️ by Ahmad Alhawari(https://github.com/yourusername).
+Made with ❤️ by [Ahmad Alhawari](https://github.com/yourusername).
